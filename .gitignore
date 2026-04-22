@@ -1,0 +1,42 @@
+# =============================================================
+#   KKR GenAI Innovations — .gitignore
+#   Files listed here are NOT uploaded to GitHub.
+#   This keeps your secret keys and junk files private.
+# =============================================================
+
+# ── Secret keys — NEVER commit these ──────────────────────────
+.env
+
+# ── Python cache files ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+
+# ── IDE and editor files ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS generated files ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Build / distribution ──────────────────────────────────────
+dist/
+build/
+*.egg-info/

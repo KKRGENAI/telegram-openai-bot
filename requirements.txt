@@ -1,0 +1,16 @@
+# =============================================================
+#   KKR GenAI Innovations — Telegram OpenAI Bot
+#   requirements.txt  |  Python package dependencies
+#
+#   Install all packages with:
+#       pip install -r requirements.txt
+# =============================================================
+
+# Telegram Bot framework — handles all Telegram communication
+python-telegram-bot==21.6
+
+# OpenAI Python SDK — connects to ChatGPT / GPT-4
+openai==1.54.0
+
+# python-dotenv — loads your .env file automatically
+python-dotenv==1.0.1
